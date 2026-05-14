@@ -1,0 +1,48 @@
+# База данных (важные данные, не загружаем!)
+equipment.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Python кэш
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+.env
+ENV/
+
+# Файлы IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи
+*.log
+logs/
+
+# Настройки с токенами (БЕЗОПАСНОСТЬ!)
+.env
+config.py
+secrets.py
+
+# Файлы PythonAnywhere
+*.pid
+*.lock
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Файлы отчётов
+*.pyc
+*.egg-info/
+dist/
+build/
