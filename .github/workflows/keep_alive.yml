@@ -1,0 +1,17 @@
+name: Keep Bot Alive
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'   # Каждые 30 минут
+  workflow_dispatch:         # Ручной запуск
+
+jobs:
+  ping-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Telegram Bot
+        env:
+          TOKEN: ${{ secrets.TOKEN }}
+        run: |
+          curl -s "https://api.telegram.org/bot${TOKEN}/getMe"
+          echo "✅ Бот активен"
